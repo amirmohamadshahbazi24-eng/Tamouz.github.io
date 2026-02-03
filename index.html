@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamouz Architecture & Construction Group</title>
+    <meta name="description"
+        content="Minimalist, luxury architecture portfolio for Tamouz Architecture and Construction Group.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Tamouz</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <!-- Image will be lazy loaded or inserted via JS/placeholder for now -->
+            <img src="hero_placeholder.jpg" alt="Minimalist Architecture" id="hero-img">
+        </div>
+        <div class="hero-content fade-in">
+            <p>Architecture & Construction</p>
+            <h1 class="display-text">Form Follows <br> Perfection</h1>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Selected Works</h2>
+        </div>
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <article class="project-card fade-in" onclick="window.location.href='project-detail.html?id=1'">
+                <img src="project1_placeholder.jpg" alt="Villa in the Hills" loading="lazy">
+                <div class="project-info">
+                    <div>
+                        <h3 class="project-title">The Onyx Villa</h3>
+                        <p class="project-meta">Tehran, 2024</p>
+                    </div>
+                    <span>View Project &rarr;</span>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card fade-in" onclick="window.location.href='project-detail.html?id=2'">
+                <img src="project1_placeholder.jpg" alt="Modern Office Complex" loading="lazy">
+                <div class="project-info">
+                    <div>
+                        <h3 class="project-title">Azadi Tower Offices</h3>
+                        <p class="project-meta">Commercial, 2023</p>
+                    </div>
+                    <span>View Project &rarr;</span>
+                </div>
+            </article>
+            <!-- Project 3 -->
+            <article class="project-card fade-in" onclick="window.location.href='project-detail.html?id=3'">
+                <img src="project1_placeholder.jpg" alt="Desert Retreat" loading="lazy">
+                <div class="project-info">
+                    <div>
+                        <h3 class="project-title">Kashan Desert Retreat</h3>
+                        <p class="project-meta">Residential, 2023</p>
+                    </div>
+                    <span>View Project &rarr;</span>
+                </div>
+            </article>
+            <!-- Project 4 -->
+            <article class="project-card fade-in" onclick="window.location.href='project-detail.html?id=4'">
+                <img src="project1_placeholder.jpg" alt="Urban Loft" loading="lazy">
+                <div class="project-info">
+                    <div>
+                        <h3 class="project-title">Tabriz Sky Loft</h3>
+                        <p class="project-meta">Interior, 2025</p>
+                    </div>
+                    <span>View Project &rarr;</span>
+                </div>
+            </article>
+        </div>
+        <div class="container" style="text-align: center; margin-top: 4rem;">
+            <a href="projects.html"
+                style="border-bottom: 1px solid #fff; padding-bottom: 5px; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.1em;">View
+                All Projects</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="fade-in">
+                    <h2 class="section-title">Philosophy</h2>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; font-weight: 300;">We build spaces that <br>
+                        breathe and inspire.</h3>
+                </div>
+                <div class="about-text fade-in">
+                    <p>Tamouz Architecture is defined by a rigorous commitment to minimalism and structural integrity.
+                        We believe that true luxury lies in the subtraction of the unnecessary, leaving only light,
+                        space, and material.</p>
+                    <p>Our approach combines modern engineering precision with timeless aesthetic principles. Every line
+                        is deliberate, every material chosen for its texture and truth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" style="background-color: #0a0a0a;">
+        <div class="container">
+            <h2 class="section-title fade-in">Contact Us</h2>
+            <div class="contact-container fade-in">
+                <div class="contact-info">
+                    <div>
+                        <span class="contact-label">Address</span>
+                        <p class="contact-value">123 Architects Ave<br>Tehran, Iran</p>
+                    </div>
+                    <div>
+                        <span class="contact-label">Email</span>
+                        <p class="contact-value"><a href="mailto:info@tamouz.com">info@tamouz.com</a></p>
+                    </div>
+                    <div>
+                        <span class="contact-label">Phone</span>
+                        <p class="contact-value">+98 21 1234 5678</p>
+                    </div>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Tamouz Architecture Group. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Tamouz Architecture</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .filter-nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 4rem 0 2rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: none;
+            border: none;
+            color: #666;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            color: #fff;
+        }
+
+        .page-header {
+            padding-top: 150px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">Tamouz</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header fade-in">
+        <h1 class="display-text" style="font-size: 4rem;">Our Work</h1>
+    </section>
+
+    <div class="container">
+        <div class="filter-nav fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="residential">Residential</button>
+            <button class="filter-btn" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" data-filter="interior">Interior</button>
+        </div>
+    </div>
+
+    <div class="project-grid" id="project-gallery">
+        <!-- Reusing same images for demo purposes -->
+        <article class="project-card fade-in" data-category="residential"
+            onclick="window.location.href='project-detail.html?id=1'">
+            <img src="project1_placeholder.jpg" alt="The Onyx Villa" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">The Onyx Villa</h3>
+                    <p class="project-meta">Tehran, 2024</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card fade-in" data-category="commercial"
+            onclick="window.location.href='project-detail.html?id=2'">
+            <img src="project1_placeholder.jpg" alt="Azadi Tower Offices" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">Azadi Tower Offices</h3>
+                    <p class="project-meta">Commercial, 2023</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card fade-in" data-category="residential"
+            onclick="window.location.href='project-detail.html?id=3'">
+            <img src="project1_placeholder.jpg" alt="Kashan Desert Retreat" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">Kashan Desert Retreat</h3>
+                    <p class="project-meta">Residential, 2023</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card fade-in" data-category="interior"
+            onclick="window.location.href='project-detail.html?id=4'">
+            <img src="project1_placeholder.jpg" alt="Tabriz Sky Loft" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">Tabriz Sky Loft</h3>
+                    <p class="project-meta">Interior, 2025</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card fade-in" data-category="commercial"
+            onclick="window.location.href='project-detail.html?id=5'">
+            <img src="project1_placeholder.jpg" alt="Shiraz Cultural Center" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">Shiraz Cultural Center</h3>
+                    <p class="project-meta">Commercial, 2022</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card fade-in" data-category="residential"
+            onclick="window.location.href='project-detail.html?id=6'">
+            <img src="project1_placeholder.jpg" alt="Caspian Villa" loading="lazy">
+            <div class="project-info">
+                <div>
+                    <h3 class="project-title">Caspian Villa</h3>
+                    <p class="project-meta">Residential, 2024</p>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Tamouz Architecture Group. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple Filter Logic
+        const buttons = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.project-card');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                items.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        // Re-trigger fade in manually or just let it be
+                        item.style.opacity = 1;
+                        item.style.transform = 'translateY(0)';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
